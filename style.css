@@ -1,0 +1,147 @@
+/* ----------------- */
+/* Custom properties */
+/* ----------------- */
+
+:root {
+    --clr-yellow: 47 88% 63%;
+    --clr-white: 0 0% 100%;
+    --clr-grey-500: 0 0% 42%;
+    --clr-grey-950: 0 0% 7%;
+}
+
+/* ----------- */
+/*    RESET    */
+/* ----------- */
+
+/* Box sizing */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+/* Reset margins */
+body,
+h1,
+h2,
+h3,
+p {
+    margin: 0;
+}
+
+/* Make images easier to work with */
+img,
+picture {
+    display: block;
+    max-inline-size: 100%;
+}
+
+/* Set up the body */
+body {
+    min-block-size: 100vh;
+    font-family: "Figtree", sans-serif;
+    font-weight: 500;
+    line-height: 1.5;
+    background-color: hsl(var(--clr-yellow));
+}
+
+/* Layout */
+.wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    min-block-size: 100svh;
+}
+
+article {
+    background-color: hsl(var(--clr-white));
+    border: 2px solid hsl(var(--clr-grey-950));
+    border-radius: 20px;
+    box-shadow: 10px 10px hsl(var(--clr-grey-950));
+    display: flex;
+    flex-direction: column;
+    padding: 1.75em;
+    margin-block: auto;
+    max-inline-size: 35rem;
+    transition: max-inline-size 300ms ease-in-out;
+
+    @media (width < 35em) {
+        max-inline-size: 90%;
+    }
+}
+
+#card-preview-img {
+    border-radius: 20px;
+}
+
+h1 {
+    font-weight: 800;
+    padding-block: 6px;
+
+    @media (width < 35em) {
+        font-size: 1.45rem;
+    }
+}
+
+h1:hover,
+h1:focus-visible {
+    color: hsl(var(--clr-yellow));
+    cursor: pointer;
+}
+
+#topic {
+    background-color: hsl(var(--clr-yellow));
+    margin-block-start: 2em;
+    margin-block-end: 0.75em;
+    padding-inline: 12px;
+    padding-block: 8px;
+    font-weight: 800;
+    border-radius: 5px;
+    align-self: flex-start;
+
+    @media (width < 35em) {
+        padding-block: 4px;
+        padding-inline: 8px;
+        font-size: 0.9rem;
+    }
+}
+
+#blog-summary {
+    color: hsl(var(--clr-grey-500));
+    margin-block-end: 20px;
+    line-height: 1.55;
+
+    @media (width < 35em) {
+        font-size: 0.875rem;
+        text-wrap: pretty;
+    }
+}
+
+.author {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+#author-avatar {
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    object-fit: cover;
+
+    @media (width < 35em) {
+        width: 42px;
+        height: 42px;
+    } 
+}
+
+#author-name {
+    font-weight: 800;
+}
+
+footer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
